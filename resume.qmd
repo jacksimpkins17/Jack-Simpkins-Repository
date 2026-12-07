@@ -1,8 +1,8 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jack Simpkins's CV
 ---
-# Isaac Newton
+# Jack Simpkins
 Physicist, Mathematician, Cambridge professor.
 
 <div id="webaddress">
